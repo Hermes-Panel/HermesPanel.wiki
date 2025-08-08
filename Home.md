@@ -7,8 +7,8 @@ HermesPanel 是一个功能强大的流量调度平台，我们建议您在开�
 ## 目录 (Table of Contents)
 
 ### 快速上手
-*   **[[Installation Guide | 安装指南]]**: 从零开始，一步步教您如何部署 HermesPanel 服务。
-*   **[[Configuration | 配置详解]]**: 详细解释 `.env` 文件中的每一个配置项。
+*   **[[Installation Guide]]**: 从零开始，一步步教您如何部署 HermesPanel 服务。
+*   **[[Configuration]]**: 详细解释 `.env` 文件中的每一个配置项。
 
 ### 使用手册
 *   **[[Rule Management | 规则管理]]**: 深入了解如何创建和管理转发规则，包括：
